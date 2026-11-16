@@ -2,25 +2,26 @@
 <html lang="en-US">
 <head>
   <title>{{ title or "fiat.lux" }}</title>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-  <meta property="og:description" content="Maki's blog" />
-  <meta property="og:image" content="https://media.fiatlux.dev/maki.png" />
-  <meta property="twitter:card" content="summary_large_image" />
-  <meta property="twitter:description" content="Maki's blog" />
-  <meta property="twitter:image" content="https://media.fiatlux.dev/maki.png" />
-  <meta name="theme-color" content="#b01717" />
-  <link rel="preload" href="/fonts/CMUSansSerif.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
-  <link rel="preload" href="/fonts/CMUSerif-Roman.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
-  <link rel="stylesheet" href="/fonts/sans.css" />
-  <link rel="stylesheet" href="/fonts/serif.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta property="og:site_name" content="Maki's blog">
+  <meta property="og:description" content="Site where Maki writes about stuff and things.">
+  <meta property="og:image" content="https://media.fiatlux.dev/maki.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="theme-color" content="#b01717">
+  <meta property="twitter:card" content="summary">
+  <link rel="preload" href="/fonts/CMUSansSerif.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="preload" href="/fonts/CMUSerif-Roman.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="stylesheet" href="/fonts/sans.css">
+  <link rel="stylesheet" href="/fonts/serif.css">
   {%- if '<code' in content %}
-  <link rel="preload" href="/fonts/CMUTypewriter-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
-  <link rel="stylesheet" href="/fonts/typewriter.css" />
-  <link rel="stylesheet" href="/code.css" />
+  <link rel="preload" href="/fonts/CMUTypewriter-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+  <link rel="stylesheet" href="/fonts/typewriter.css">
+  <link rel="stylesheet" href="/code.css">
   {%- endif %}
   {%- if 'class="katex' in content %}
-  <link rel="stylesheet" href="/katex/katex.min.css" />
+  <link rel="stylesheet" href="/katex/katex.min.css">
   {%- endif %}
   <style>
     h1, h2 { font-family: "Computer Modern Serif", serif; }
