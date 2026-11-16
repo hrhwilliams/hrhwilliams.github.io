@@ -8,7 +8,6 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("website/code.css");
   eleventyConfig.addPassthroughCopy({
     "website/favicon.ico": "favicon.ico",
-    "website/favicon.png": "favicon.png",
     "node_modules/katex/dist/katex.min.css": "katex/katex.min.css",
     "node_modules/katex/dist/fonts": "katex/fonts",
   });
