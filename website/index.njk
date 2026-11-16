@@ -1,0 +1,17 @@
+---
+layout: base.njk
+---
+<h1>Maki</h1>
+<p>hi this is maki site</p>
+<p>read at your own risk</p>
+<hr style="width: 8em;">
+<h2>posts</h2>
+<ul>
+  {%- for post in collections.posts | reverse %}
+  <li><a href="{{ post.url }}">{{ post.data.title }}</a> · {{ post.date | isoDate }}</li>
+  {%- endfor %}
+</ul>
+<h2>links</h2>
+<ul>
+  <li><a href="https://www.youtube.com/watch?v=EETV2JNBhcc">checkpoint</a></li>
+</ul>

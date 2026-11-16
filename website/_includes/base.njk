@@ -1,13 +1,20 @@
 <!doctype html>
 <html lang="en-US">
 <head>
-  <title>fiat.lux</title>
+  <title>{{ title or "fiat.lux" }}</title>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
   <link rel="preload" href="/fonts/CMUSansSerif.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
   <link rel="preload" href="/fonts/CMUSerif-Roman.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
   <link rel="stylesheet" href="/fonts/sans.css">
   <link rel="stylesheet" href="/fonts/serif.css">
+  {%- if '<code' in content %}
+  <link rel="stylesheet" href="/fonts/typewriter.css">
+  <link rel="stylesheet" href="/code.css">
+  {%- endif %}
+  {%- if 'class="katex' in content %}
+  <link rel="stylesheet" href="/katex/katex.min.css">
+  {%- endif %}
   <style>
     * { text-align: center; }
     h1, h2 { font-family: "Computer Modern Serif", serif; }
@@ -19,14 +26,7 @@
 </head>
 <body>
   <main>
-    <h1>Maki</h1>
-    <p>hi this is maki site</p>
-    <p>read at your own risk</p>
-    <hr style="width: 8em;">
-    <h2>links</h2>
-    <ul>
-      <a href="https://www.youtube.com/watch?v=EETV2JNBhcc">checkpoint</a>
-    </ul>
+    {{ content | safe }}
   </main>
 </body>
 </html>

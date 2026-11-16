@@ -1,5 +1,0 @@
-{
-  "imports": {
-    "katex": "npm:katex@^0.19.1"
-  }
-}

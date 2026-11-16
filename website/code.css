@@ -1,0 +1,21 @@
+code, pre { font-family: "Computer Modern Typewriter", monospace; }
+pre, pre * { text-align: left; }
+pre {
+  max-width: 40em;
+  margin: 1em auto;
+  padding: 0.8em 1em;
+  overflow-x: auto;
+  background: #f4f7f8;
+  border-radius: 4px;
+  line-height: 1.4;
+}
+
+.token.comment, .token.prolog, .token.doctype, .token.cdata { color: #6b7b80; font-style: italic; }
+.token.keyword, .token.selector, .token.important, .token.atrule { color: #23738a; font-weight: bold; }
+.token.string, .token.char, .token.attr-value, .token.regex { color: #17805a; }
+.token.number, .token.boolean, .token.constant, .token.symbol { color: #a8512f; }
+.token.function, .token.class-name { color: #5a4ca3; }
+.token.tag, .token.property, .token.builtin { color: #2f6db0; }
+.token.operator, .token.punctuation { color: #555; }
+.token.inserted { color: #17805a; }
+.token.deleted { color: #b3261e; }

@@ -1,0 +1,8 @@
+---
+layout: base.njk
+---
+<h1>{{ title }}</h1>
+<p><time datetime="{{ page.date | isoDate }}">{{ page.date | isoDate }}</time></p>
+<hr style="width: 8em;">
+{{ content | safe }}
+<p><a href="/">home</a></p>
