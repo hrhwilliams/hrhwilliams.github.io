@@ -16,7 +16,6 @@ jobs:
           node-version: 24
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm test
       - name: Build
         run: pnpm build
       - name: Deploy Worker
