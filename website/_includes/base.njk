@@ -1,18 +1,11 @@
 <!doctype html>
 <html lang="en-US">
 <head>
-  <title>{{ title or "fiat.lux" }}</title>
+  <title>{{ title or "Harlan Williams" }}</title>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta property="og:site_name" content="Maki&rsquo;s blog">
-  <meta property="og:type" content="rich">
-  <meta property="og:description" content="Site where Maki writes about stuff and things.">
-  <meta property="og:image" content="https://media.fiatlux.dev/maki.png">
-  <meta property="og:image:width" content="512">
-  <meta property="og:image:height" content="512">
-  <meta property="og:image:alt" content="me!">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta property="og:description" content="Resume site for Harlan Williams">
   <meta name="theme-color" content="#b01717">
-  <meta property="twitter:card" content="summary">
   <link rel="preload" href="/fonts/CMUSansSerif.woff2" as="font" type="font/woff2" crossorigin="anonymous">
   <link rel="preload" href="/fonts/CMUSerif-Roman.woff2" as="font" type="font/woff2" crossorigin="anonymous">
   <link rel="stylesheet" href="/fonts/sans.css">
@@ -26,15 +19,67 @@
   <link rel="stylesheet" href="/katex/katex.min.css">
   {%- endif %}
   <style>
-    h1, h2 { font-family: "Computer Modern Serif", serif; }
-    body { font-family: "Computer Modern Sans", sans-serif; text-align: center; }
-    .post { text-align: left; max-width: 40em; margin: 0 auto; }
+    body {
+      background-color: #f4f0f0;
+      color: #2e2a3a;
+      font-family: "Computer Modern Sans", sans-serif;
+      max-width: 600px;
+      margin-inline: auto;
+      padding-inline: 100px;
+    }
+    h1, h2, h3 {
+      font-family: "Computer Modern Serif", serif;
+      text-wrap: balance;
+      position: relative;
+      zoom: 1.25;
+    }
+    h4, h5 { font-family: "Computer Modern Sans", sans-serif; }
+    .margin-logo {
+      position: absolute;
+      right: 100%;
+      margin-right: 0.4em;
+      height: 1em;
+      top: calc((1lh - 1em) / 2);
+      transform-origin: bottom right;
+      transition: transform 0.15s;
+    }
+    .margin-logo:hover { transform: scale(1.1); }
+    .margin-date {
+      position: absolute;
+      left: 100%;
+      inset-block: 0;
+      margin-left: 1.2em;
+      display: flex;
+      align-items: center;
+      white-space: nowrap;
+      font: 0.6em "Computer Modern Sans", sans-serif;
+      color: #8a8494;
+    }
+    @media (max-width: 1000px) {
+      .margin-date { position: static; display: block; margin: 0.3em 0 0; }
+    }
+    p { text-align: justify; hyphens: auto; text-wrap: pretty; }
     ul { list-style: none; padding-left: 0; }
-    a:link, a:visited { color: #5fadc1;}
-    a:hover, a:active { color: #27ecaa; }
+    a:link, a:visited { color: #3239b5;}
+    a:hover, a:active { color: #279aec; }
+    .dots {
+      position: fixed;
+      inset: 0 50% 0 0;
+      z-index: -1;
+      pointer-events: none;
+      filter: contrast(20);
+      mix-blend-mode: multiply;
+      opacity: 0.15;
+      background:
+        linear-gradient(to right, #000, #808080 calc(100% - 400px)),
+        radial-gradient(circle, #000, #fff 4px) -8.5px -8.5px / 34px 34px,
+        radial-gradient(circle, #000, #fff 4px) 8.5px 8.5px / 34px 34px;
+      background-blend-mode: screen, multiply, normal;
+    }
   </style>
 </head>
 <body>
+  <div class="dots" aria-hidden="true"></div>
   <main>
     {{ content | safe }}
   </main>
