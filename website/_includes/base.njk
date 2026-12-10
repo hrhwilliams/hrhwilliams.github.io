@@ -58,6 +58,13 @@
     @media (max-width: 1000px) {
       .margin-date { position: static; display: block; margin: 0.3em 0 0; }
     }
+    @media (max-width: 600px) {
+      body { padding-inline: 3rem; }
+      h3:has(.margin-logo) { display: flex; flex-wrap: wrap; align-items: center; column-gap: 0.4em; }
+      h3 > a:has(.margin-logo) { order: -1; display: flex; }
+      .margin-logo { position: static; margin: 0; }
+      .margin-date { flex-basis: 100%; }
+    }
     p { text-align: justify; hyphens: auto; text-wrap: pretty; }
     ul { list-style: none; padding-left: 0; }
     a:link, a:visited { color: #3239b5;}
