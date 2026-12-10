@@ -65,7 +65,8 @@
       .margin-logo { position: static; margin: 0; }
       .margin-date { flex-basis: 100%; }
     }
-    p { text-align: justify; hyphens: auto; text-wrap: pretty; }
+    p { hyphens: auto; text-wrap: pretty; }
+    @media (min-width: 601px) { p { text-align: justify; } }
     ul { list-style: none; padding-left: 0; }
     a:link, a:visited { color: #3239b5;}
     a:hover, a:active { color: #279aec; }
