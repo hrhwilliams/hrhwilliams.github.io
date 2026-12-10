@@ -62,6 +62,10 @@
     ul { list-style: none; padding-left: 0; }
     a:link, a:visited { color: #3239b5;}
     a:hover, a:active { color: #279aec; }
+    @property --mx { syntax: "<length>"; inherits: false; initial-value: -999px; }
+    @property --my { syntax: "<length>"; inherits: false; initial-value: -999px; }
+    @property --r { syntax: "<length>"; inherits: false; initial-value: 0px; }
+    @media (prefers-reduced-motion: reduce) { .dots { transition: none !important; } }
     .dots {
       position: fixed;
       inset: 0 50% 0 0;
@@ -70,11 +74,13 @@
       filter: contrast(20);
       mix-blend-mode: multiply;
       opacity: 0.15;
+      transition: --mx 0.25s ease-out, --my 0.25s ease-out, --r 0.4s ease-out;
       background:
+        radial-gradient(circle at var(--mx) var(--my), #808080, #000 var(--r)),
         linear-gradient(to right, #000, #808080 calc(100% - 400px)),
         radial-gradient(circle, #000, #fff 4px) -8.5px -8.5px / 34px 34px,
         radial-gradient(circle, #000, #fff 4px) 8.5px 8.5px / 34px 34px;
-      background-blend-mode: screen, multiply, normal;
+      background-blend-mode: screen, screen, multiply, normal;
     }
   </style>
 </head>
@@ -83,5 +89,14 @@
   <main>
     {{ content | safe }}
   </main>
+  <script>
+    const dots = document.querySelector(".dots");
+    addEventListener("pointermove", (e) => {
+      dots.style.setProperty("--mx", e.clientX + "px");
+      dots.style.setProperty("--my", e.clientY + "px");
+      dots.style.setProperty("--r", "80px");
+    });
+    document.documentElement.addEventListener("pointerleave", () => dots.style.setProperty("--r", "0px"));
+  </script>
 </body>
 </html>

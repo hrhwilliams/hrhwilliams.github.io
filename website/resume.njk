@@ -4,29 +4,27 @@ permalink: /
 ---
 <h1>Harlan Williams</h1>
 
-<p>Contact me at <a href="mailto:hrw@berkeley.edu">hrw@berkeley.edu</a> or <a href="mailto:harlanrhwilliams@gmail.com">harlanrhwilliams@gmail.com</a>.</p>
+<p>Feel free to reach out to me at <a href="mailto:hrw@berkeley.edu">hrw@berkeley.edu</a>, <a href="mailto:harlanrhwilliams@gmail.com">harlanrhwilliams@gmail.com</a>, or find me on <a href="https://github.com/hrhwilliams"><svg width="1em" height="1em" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" style="vertical-align: -0.125em"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg> GitHub</a>.</p>
 
 <h2>Experience</h2>
 
 <h3>Arctos <a href="https://arctosdb.org/"><img src="/assets/arctos.svg" alt="Arctos logo" class="margin-logo"></a><span class="margin-date">July 2026 &ndash; present</span></h3>
 
-<p><a href="https://arctosdb.org/">Arctos</a> is a collection management system and shared online database that natural history museums use to catalog their specimens. Since July 2026 I&rsquo;ve worked for Arctos directly.</p>
+<p><a href="https://arctosdb.org/">Arctos</a> is a collection management system and shared online database that natural history museums use to catalog their specimens and make their data available to researchers.</p>
 
 <h4>Arctos Reciprocal Relationship Portal</h4>
 
-<p>I built the <a href="https://arctos-tpt-portal.netlify.app/">Arctos reciprocal relationship portal</a> for Arctos. It&rsquo;s a search tool for parasite and pathogen records: you can find specimens by taxon, place, collection date, collector, or any recorded parasite or pathogen test. For example, every Alaskan red-backed vole examined for ectoparasites since 1990.</p>
+<p>The <a href="https://arctos-tpt-portal.netlify.app/">Arctos reciprocal relationship portal</a> is a search portal that makes querying for nested data or relational data in Arctos much more simple and intuitive. To build this, I wrote both a frontend with <a href="https://svelte.dev/">Svelte</a> and a backend in Python using <a href="https://fastapi.tiangolo.com/">FastAPI</a>, with cached Arctos data stored in a <a href="https://duckdb.org/">DuckDB</a> database. The result was a clean search interface with very quick responses due to how much time I spent optimizing DuckDB queries.</p>
 
 <h4>ArctosR</h4>
 
-<p>Before that, I developed ArctosR, an R package, through <a href="https://summerofcode.withgoogle.com/archive/2024/projects/AjT0aUpE">Google Summer of Code 2024</a>. It lets researchers request data from the Arctos database directly from R. The documentation is <a href="https://hrhwilliams.github.io/ArctosR">here</a>, and the paper describing it is listed under Papers below.</p>
+<p><a href="https://github.com/hrhwilliams/ArctosR">ArctosR</a> is an R package I developed with <a href="https://orcid.org/0000-0002-2611-1767">Marlon E. Cobos</a> acting as mentor as part of <a href="https://summerofcode.withgoogle.com/archive/2024/projects/AjT0aUpE">Google Summer of Code 2024</a>. The package provides a programmatic way to download data from Arctos for immediate integration in data processing scripts. The package is published on <a href="https://CRAN.R-project.org/package=ArctosR">CRAN</a> and also has an associated <a href="doi:10.17161/bi.v20i2.25022">publication</a> in <i>Biodiversity Informatics</i>.</p>
 
 <h3>Teaching <a href="https://www.ku.edu/"><img src="/assets/ku.svg" alt="University of Kansas Jayhawk logo" class="margin-logo"></a><span class="margin-date">Spring 2024, Spring 2025</span></h3>
 
-<p>I was a graduate teaching assistant at the University of Kansas for two courses: EECS 348, Software Engineering, in Spring 2024, and EECS 268, Programming II, in Spring 2025.</p>
+<p>I was a graduate teaching assistant at the University of Kansas for EECS 348, Software Engineering in the 2024 Spring semester, and EECS 268, Programming II in the 2025 Spring semester, in which both times I taught two lab sections of around 30 students each.</p>
 
-<p>For EECS 348 I wrote the lab material myself: eleven lab write-ups, each with slides, covering Git and GitHub, regular expressions, Makefiles, web programming, UML, C and <span style="white-space: nowrap">C++</span>, and Docker. It&rsquo;s all on the <a href="https://people.eecs.ku.edu/~h054w684/">class website</a>.</p>
-
-<p>I also built a <a href="https://github.com/hrhwilliams/EECS348_Lab-7-template">GitHub template repository with an autograder</a> for the labs. Students got hands-on experience with continuous integration, and could check whether their work would get full marks before they submitted it.</p>
+<p>For EECS 348, I maintained a <a href="https://people.eecs.ku.edu/~h054w684/">class website</a> where I posted write-ups about each lab and the slides I presented on that day. I also built a <a href="https://github.com/hrhwilliams/EECS348_Lab-7-template">GitHub template repository with an autograder</a> for the labs, which got adopted by the entire class for that semester.</p>
 
 <h2>Papers</h2>
 
@@ -46,7 +44,7 @@ permalink: /
 
 <p>University of Kansas in Lawrence, KS. GPA 3.25. Honor Roll, Spring 2018.</p>
 
-<p>In my Junior and Senior years, I worked in Dr. David D Weis&rsquo;s lab performing mass spectrometry analysis of <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7696067/">deuterated proteins</a>. During my time in his lab, I also learned Python in order to perform analysis on the data from our mass spectrometers, which eventually became more interesting than physical lab work and is what lead me to eventually change fields to Computer Science.</p>
+<p>In my Junior and Senior years, I worked in <a href="https://orcid.org/0000-0003-3032-1211">Dr. David Weis&rsquo;s</a> lab performing mass spectrometry analysis of <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7696067/">deuterated proteins</a>. During my time in his lab, I also learned Python in order to perform analysis on the data from our mass spectrometers, which eventually became more interesting than physical lab work and is what lead me to eventually change fields to Computer Science.</p>
 
 <h3>Hutchinson Community College<a href="https://www.hutchcc.edu/"><img src="/assets/hutchcc.png" alt="Hutchinson Community College dragon logo" class="margin-logo"></a><span class="margin-date">Fall 2016 &ndash; Summer 2017</span></h3>
 
